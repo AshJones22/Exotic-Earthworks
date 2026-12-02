@@ -93,41 +93,40 @@ def frame(img, alt, cap="", cover=False, w=700, h=525):
 # ---------------- ABOUT ----------------
 about = f"""<section class="ph"><div class="in hgrid">
 <div><div class="eyebrow">About us</div>
-<h1>Mini excavator hire across Sydney &amp; the Central Coast</h1>
-<p class="lead">Exotic Earthworks is based in Londonderry. We hire out a 1.8 tonne mini excavator with trailer: dry hire so you can do the job yourself, or wet hire with an experienced operator.</p>
+<h1>Family owned. Sydney &amp; Central Coast.</h1>
+<p class="lead">Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing. We offer excavator hire.</p>
 {BTNS}</div>
-{frame("photo-10.jpg","Exotic Earthworks 1.8 tonne mini excavator","1.8T mini excavator &middot; UHI UME18".replace("&middot;","·"))}
+{frame("photo-10.jpg","Exotic Earthworks 1.8 tonne mini excavator","Exotic Earthworks excavator hire")}
 </div></section>
 
 <section style="padding:0 0 56px"><div class="in"><div class="stats">
-<div><b>1.8 t</b><span>Operating weight</span></div>
-<div><b>990 mm</b><span>Narrow-access width</span></div>
-<div><b>$100</b><span>Dry hire per day</span></div>
-<div><b>8</b><span>Attachments available</span></div>
+<div><b>10+</b><span>Years experience</span></div>
+<div><b>Family</b><span>Owned business</span></div>
+<div><b>Sydney</b><span>&amp; Central Coast</span></div>
+<div><b>1.8 t</b><span>Excavator hire</span></div>
 </div></div></section>
 
 <section class="band alt"><div class="in split">
 {frame("photo-13.jpg","Mini excavator working on a stump removal job",w=403,h=467)}
-<div><div class="eyebrow">Who we are</div><h2>Local, practical and easy to deal with</h2>
-<p>We&rsquo;re a local earthworks and excavator hire business servicing Sydney and the Central Coast. Whether you want to dig it yourself or have an operator do it for you, we aim to keep it simple.</p>
-<p>Pick your dates, choose your attachments, pay your deposit online, and we deliver the machine to your site and collect it when you&rsquo;re done.</p>
-<ul class="ticks"><li>Dry hire from $100 per day</li><li>Wet hire with an experienced operator, free quotes</li><li>Drop off $50 within Sydney metro, $75 outside</li></ul></div>
+<div><div class="eyebrow">Who we are</div><h2>We want to be known as Exotic Earthworks</h2>
+<p>We&rsquo;re a family owned business operating in Sydney and the Central Coast. With over 10 years of experience across construction, landscaping and plumbing, we know what it takes to get a job done properly.</p>
+<p>We offer excavator hire, either dry hire so you can do the job yourself, or wet hire with an experienced operator.</p></div>
 </div></section>
 
 <section class="band"><div class="in">
-<div class="eyebrow">Why hire from us</div><h2>Simple from first click to job done</h2>
+<div class="eyebrow">Our experience</div><h2>Over 10 years on the tools</h2>
 <div class="feat">
-<div class="card">{ico("cal")}<h3>Simple booking</h3><p class="muted" style="margin:0">Pick your dates, complete the form and pay the deposit online to lock them in.</p></div>
-<div class="card">{ico("tag")}<h3>Clear pricing</h3><p class="muted" style="margin:0">Dry hire from $100 per day, a $250 deposit that comes off your total, and free wet hire quotes.</p></div>
-<div class="card">{ico("truck")}<h3>Delivered to you</h3><p class="muted" style="margin:0">We bring the excavator on a trailer and collect it, so there&rsquo;s nothing to tow.</p></div>
+<div class="card">{ico("truck")}<h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
+<div class="card">{ico("pin")}<h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
+<div class="card">{ico("tag")}<h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
 </div></div></section>
 
 <section class="band alt"><div class="in split rev">
 {frame("photo-14.jpg","Excavator bucket digging a trench in a lawn",w=627,h=350)}
-<div><div class="eyebrow">The machine</div><h2>Built for tight access</h2>
-<p>Our UHI UME18 is only 990 mm wide with the tracks retracted, so it fits through most side gates and narrow access points. The expandable tracks open to 1,240 mm for a wide, stable stance once it&rsquo;s in the yard.</p>
-<ul class="ticks"><li>Kubota diesel engine</li><li>Expandable tracks for stability</li><li>Eight attachments, from digging buckets to a thumb grab and ripper</li></ul>
-<div class="chips"><span>Sydney</span><span>Central Coast</span><span>Western Sydney</span></div></div>
+<div><div class="eyebrow">Excavator hire</div><h2>Hire the machine, or hire us</h2>
+<p>Our 1.8 tonne mini excavator fits through tight access, and comes with a trailer, delivered to your site.</p>
+<ul class="ticks"><li>Dry hire from $100 per day</li><li>Wet hire with an experienced operator, free quotes</li><li>Eight attachments available</li></ul>
+<div class="chips"><span>Sydney</span><span>Central Coast</span></div></div>
 </div></section>
 {cta("Ready to book?", "Check your dates and lock them in with a deposit. Questions first? We&rsquo;re happy to help.")}"""
 
@@ -216,7 +215,7 @@ contact = f"""<section class="ph sm"><div class="in">
 {cta("Ready to book?", "Pick your dates and pay your deposit online.")}"""
 
 PAGES = [
-    ("about", "About Us | Exotic Earthworks", "About Exotic Earthworks: mini excavator hire across Sydney and the Central Coast, based in Londonderry. Dry hire from $100/day or wet hire with an operator.", about, ""),
+    ("about", "About Us | Exotic Earthworks", "Exotic Earthworks is a family owned business in Sydney and the Central Coast with over 10 years of experience in construction, landscaping and plumbing. We offer excavator hire.", about, ""),
     ("services", "Our Services | Excavator Hire, Trenching, Pool Digs | Exotic Earthworks", "Wet hire with an experienced operator and dry hire of a 1.8 tonne mini excavator: trenching, pool digs, stump removal, levelling, post holes and more across Sydney and the Central Coast.", services, ""),
     ("contact", "Contact Us | Exotic Earthworks", "Contact Exotic Earthworks for mini excavator hire and quotes across Sydney and the Central Coast. Message us on Facebook Messenger or send an enquiry.", contact, g.cscript),
 ]
