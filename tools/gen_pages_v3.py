@@ -105,11 +105,10 @@ about = f"""<section class="ph"><div class="in">
 <div class="frame"><img src="/img/about-3.jpg" alt="Curved stone retaining wall with garden beds" width="640" height="800"></div>
 </div></div></section>
 
-<section class="band alt"><div class="in split">
-{frame("photo-13.jpg","Mini excavator working on a stump removal job",w=403,h=467)}
-<div><div class="eyebrow">Who we are</div><h2>We want to be known as Exotic Earthworks</h2>
-<p>We&rsquo;re a family owned business operating in Sydney and the Central Coast. With over 10 years of experience across construction, landscaping and plumbing, we know what it takes to get a job done properly.</p>
-<p>We offer excavator hire, either dry hire so you can do the job yourself, or wet hire with an experienced operator.</p></div>
+<section class="band alt"><div class="in">
+<div class="eyebrow">Who we are</div><h2>We want to be known as Exotic Earthworks</h2>
+<p style="max-width:760px">We&rsquo;re a family owned business operating in Sydney and the Central Coast. With over 10 years of experience across construction, landscaping and plumbing, we know what it takes to get a job done properly.</p>
+<p style="max-width:760px">We offer excavator hire, either dry hire so you can do the job yourself, or wet hire with an experienced operator.</p>
 </div></section>
 
 <section class="band"><div class="in">
