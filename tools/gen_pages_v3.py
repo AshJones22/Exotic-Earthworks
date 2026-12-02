@@ -91,20 +91,11 @@ def frame(img, alt, cap="", cover=False, w=700, h=525):
     return f'<div class="frame{" cover" if cover else ""}"><img src="/img/{img}" alt="{e(alt)}" width="{w}" height="{h}">{c}</div>'
 
 # ---------------- ABOUT ----------------
-about = f"""<section class="ph"><div class="in hgrid">
-<div><div class="eyebrow">About us</div>
-<h1>Family owned. Sydney &amp; Central Coast.</h1>
-<p class="lead">Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing. We offer excavator hire.</p>
-{BTNS}</div>
-{frame("photo-10.jpg","Exotic Earthworks 1.8 tonne mini excavator","Exotic Earthworks excavator hire")}
+about = f"""<section class="ph"><div class="in">
+<div class="eyebrow">About us</div>
+<h1>Exotic Earthworks</h1>
+<p class="lead" style="margin-bottom:0">Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing. We offer excavator hire.</p>
 </div></section>
-
-<section style="padding:0 0 56px"><div class="in"><div class="stats">
-<div><b>10+</b><span>Years experience</span></div>
-<div><b>Family</b><span>Owned business</span></div>
-<div><b>Sydney</b><span>&amp; Central Coast</span></div>
-<div><b>1.8 t</b><span>Excavator hire</span></div>
-</div></div></section>
 
 <section class="band alt"><div class="in split">
 {frame("photo-13.jpg","Mini excavator working on a stump removal job",w=403,h=467)}
