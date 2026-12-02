@@ -96,7 +96,7 @@ def frame(img, alt, cap="", cover=False, w=700, h=525):
 about = f"""<section class="ph"><div class="in">
 <div class="eyebrow">About us</div>
 <h1>Exotic Earthworks</h1>
-<p class="lead" style="margin-bottom:0">Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing. We offer excavator hire.</p>
+<p class="lead" style="margin-bottom:0">Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing. Bringing a landscape to life through Dream, Design and Vision is our passion.</p>
 </div></section>
 
 <section style="padding:0 0 56px"><div class="in"><div class="trio">
