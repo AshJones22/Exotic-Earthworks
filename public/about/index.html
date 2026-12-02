@@ -275,6 +275,8 @@ header .logo-img{transition:height .65s cubic-bezier(.45,0,.2,1)!important;will-
 .pg .frame img{display:block;width:100%;height:auto}
 .pg .frame.cover img{aspect-ratio:4/3;object-fit:cover}
 .pg .frame .cap{position:absolute;left:14px;bottom:14px;background:rgba(15,16,18,.78);backdrop-filter:blur(4px);color:#fff;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px}
+.pg .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.pg .trio .frame img{aspect-ratio:4/5;object-fit:cover;width:100%}
+@media(max-width:520px){.pg .trio{gap:8px}.pg .trio .frame{border-radius:10px}}
 .pg .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
 .pg .stats div{padding:22px 16px;text-align:center;border-left:1px solid var(--line)}.pg .stats div:first-child{border-left:0}
 .pg .stats b{display:block;font-size:30px;line-height:1.1;font-weight:800}.pg .stats span{font-size:13px;color:var(--muted)}
@@ -332,6 +334,12 @@ header .logo-img{transition:height .65s cubic-bezier(.45,0,.2,1)!important;will-
 <h1>Exotic Earthworks</h1>
 <p class="lead" style="margin-bottom:0">Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing. We offer excavator hire.</p>
 </div></section>
+
+<section style="padding:0 0 56px"><div class="in"><div class="trio">
+<div class="frame"><img src="/img/about-1.jpg" alt="Stone slab garden path with gravel and lawn" width="640" height="800"></div>
+<div class="frame"><img src="/img/about-2.jpg" alt="Landscaped garden beds with paved edging and lawn" width="640" height="800"></div>
+<div class="frame"><img src="/img/about-3.jpg" alt="Curved stone retaining wall with garden beds" width="640" height="800"></div>
+</div></div></section>
 
 <section class="band alt"><div class="in split">
 <div class="frame"><img src="/img/photo-13.jpg" alt="Mini excavator working on a stump removal job" width="403" height="467"></div>
