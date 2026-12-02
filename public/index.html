@@ -677,14 +677,6 @@ var bi=0;
 function applyBg(){var b=BGS[bi],r=b.f(),fx=$("bgfx");document.body.style.backgroundColor=r[2]||"";if(b.fx){fx.style.backgroundImage=r[0];document.body.style.backgroundImage="none"}else{fx.style.backgroundImage="none";document.body.style.backgroundImage=r[0];document.body.style.backgroundSize=r[1]}$("bgsw").textContent="Background: "+b.n+" ↻"}
 applyBg();
 var bb=document.querySelector(".brandbox");bb.onclick=function(e){if(e.target.closest("a"))return;if(!window.matchMedia("(hover:hover)").matches)bb.classList.toggle("big")};
-var bbSt=0,bbDy=0;
-function bbTop(){return (window.pageYOffset||0)<=0}
-function bbOn(){bb.classList.add("big");bbDy=0}
-window.addEventListener("scroll",function(){var y=window.pageYOffset||0;if(y>16)bb.classList.remove("big");else if(y<-24)bbOn()},{passive:true});
-window.addEventListener("wheel",function(e){if(!bbTop())return;if(e.deltaY<0){bbDy+=-e.deltaY;if(bbDy>=60)bbOn()}else{bbDy=0}},{passive:true});
-window.addEventListener("touchstart",function(e){bbSt=bbTop()?e.touches[0].clientY:null},{passive:true});
-window.addEventListener("touchmove",function(e){if(bbSt===null||!bbTop())return;if(e.touches[0].clientY-bbSt>=60)bbOn()},{passive:true});
-window.addEventListener("keydown",function(e){if(bbTop()&&(e.key==="ArrowUp"||e.key==="PageUp"))bbOn()});
 var KB=[
  {k:/^(hi|hello|hey)\b|g'?day/,a:"Hi! I can help with prices, service areas, the machine and how to book. What would you like to know?"},
  {k:/bond|deposit/,a:"Dry hire needs a $250 deposit, which comes off your total hire cost, plus an ID check on pick-up. We also keep a card on file to cover any damage."},
