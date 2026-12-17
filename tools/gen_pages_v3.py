@@ -205,7 +205,7 @@ contact = f"""<section class="ph sm"><div class="in">
 <div class="card infocard" style="margin-top:18px">{ico("phone")}<div style="flex:1;min-width:0"><b>Call or text us</b><span class="muted">The quickest way to reach us.</span><span id="cnum" style="display:none;font-size:22px;font-weight:800;margin-top:6px;white-space:nowrap"></span><span class="btns" style="margin-top:12px;gap:10px;flex-wrap:nowrap"><a class="btn" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ccall" href="#" rel="nofollow">Call us now</a><a class="btn ghost" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ctext" href="#" rel="nofollow">Text us now</a></span></div></div></div>
 <div>
 <div class="card infocard">{ico("share")}<div><b>Follow us</b><span class="muted"><a href="{g.FB}" target="_blank" rel="noopener">Facebook</a> &middot; <a href="{g.IG}" target="_blank" rel="noopener">Instagram</a></span></div></div>
-<div class="card infocard">{ico("pin")}<div><b>Service area</b><span class="muted">Sydney &amp; Central Coast. Based in Londonderry.</span></div></div>
+<div class="card infocard">{ico("pin")}<div><b>Service area</b><span class="muted">Sydney &amp; Central Coast (Surrounding Suburbs)</span></div></div>
 {frame("photo-10.jpg","Exotic Earthworks mini excavator","Ready for your next job")}
 </div>
 </div></section>
