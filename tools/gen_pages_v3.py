@@ -148,7 +148,7 @@ SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches."
       ("Soil, rubble & spoil moving", "Shift and load material around your site.", "svc-soil-rubble-spoil-moving.jpg"),
       ("Plumbing support", "Digging for pipe, water and sewer lines.", "svc-plumbing-support.jpg")]
 scards = "".join(f'<div class="sc"><img src="/img/{im}" alt="{e(t)}" width="700" height="525"><div class="t"><b>{e(t)}</b><span>{e(d)}</span></div></div>' for t, d, im in SC)
-ATT = ["200 mm digging bucket", "400 mm digging bucket", "600 mm digging bucket", "1000 mm mud bucket", "Thumb grab", "Ripper", "Rake", "Quick hitch"]
+ATT = ["200 mm digging bucket", "400 mm digging bucket", "600 mm digging bucket", "1000 mm mud bucket", "Thumb grab", "Ripper", "Rock crusher", "Rake", "Quick hitch"]
 services = f"""<section class="ph"><div class="in hgrid">
 <div><div class="eyebrow">Our services</div>
 <h1>Earthworks Services &amp; Excavator Hire</h1>
@@ -171,7 +171,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div><div class="eyebrow">Dry hire</div><h2>Hire the machine, do it yourself</h2>
 <p>A 1.8 tonne mini excavator with trailer, delivered to your site. From <b>$100 per day</b>.</p>
 <ul class="ticks"><li>2 day minimum hire</li><li>$250 deposit comes off your total hire cost</li><li>Drop off $50 within Sydney metro, $75 outside</li><li>Pay the remaining amount 24 hours before delivery or pick up</li></ul>
-<div class="eyebrow" style="margin-top:6px">Eight attachments available</div>
+<div class="eyebrow" style="margin-top:6px">Nine attachments available</div>
 <div class="chips">{"".join(f"<span>{e(a)}</span>" for a in ATT)}</div>
 <div class="btns" style="margin-top:22px"><a class="btn" href="/excavator-hire/#choose">Check dates &amp; book</a></div></div>
 </div></section>
