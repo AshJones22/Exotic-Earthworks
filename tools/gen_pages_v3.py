@@ -127,7 +127,7 @@ about = f"""<section class="ph"><div class="in">
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
-<a class="card lk" href="/excavator-hire/#choose"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
+<a class="card lk" href="/excavator-hire/"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
 {cta("Ready to book?", "Check your dates and lock them in with a deposit. Questions first? We&rsquo;re happy to help.")}"""
