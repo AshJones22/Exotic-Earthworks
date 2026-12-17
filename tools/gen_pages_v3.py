@@ -132,6 +132,10 @@ about = f"""<section class="ph"><div class="in">
 
 {cta("Ready to book?", "Check your dates and lock them in with a deposit. Questions first? We&rsquo;re happy to help.")}"""
 
+_m = re.search(r'<section class="band"><div class="in">\n<div class="eyebrow">Our experience</div>.*?</section>', about, re.S)
+assert _m, "experience section not found"
+EXP = _m.group(0)
+
 # ---------------- SERVICES ----------------
 SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches.", "photo-01.jpg"),
       ("Pool & spa digs", "Small plunge pools, spas and tight-access excavation.", "svc-pool-spa-digs.jpg"),
@@ -151,6 +155,8 @@ services = f"""<section class="ph"><div class="in hgrid">
 {BTNS}</div>
 {frame("photo-14.jpg","Excavator digging a trench along a lawn","",cover=True,w=627,h=350)}
 </div></section>
+
+{EXP}
 
 <section class="band alt"><div class="in">
 <div class="eyebrow">Wet hire</div><h2>Jobs we do with an operator</h2>
