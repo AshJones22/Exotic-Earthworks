@@ -146,7 +146,7 @@ scards = "".join(f'<div class="sc"><span class="tg">Wet hire</span><img src="/im
 ATT = ["200 mm digging bucket", "400 mm digging bucket", "600 mm digging bucket", "1000 mm mud bucket", "Thumb grab", "Ripper", "Rake", "Quick hitch"]
 services = f"""<section class="ph"><div class="in hgrid">
 <div><div class="eyebrow">Our services</div>
-<h1>Excavation services for homes and job sites</h1>
+<h1>Earthworks Services &amp; Excavator Hire</h1>
 <p class="lead">Have our experienced operator do the job with wet hire, or hire the machine yourself with dry hire. Wet hire is quoted per job and quotes are free.</p>
 {BTNS}</div>
 {frame("photo-14.jpg","Excavator digging a trench along a lawn","",cover=True,w=627,h=350)}
