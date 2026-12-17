@@ -69,7 +69,9 @@ CSS = """<style>
 .pg .steps4 div::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#800020;color:#fff;font-weight:800;margin-bottom:12px}
 .pg .cta{margin:0;padding:64px 0;text-align:center;background:linear-gradient(135deg,#800020,#4f0014);color:#fff;display:block}
 .pg .cta h2{color:#fff}.pg .cta p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 22px}
-.pg .cta .btn{display:inline-block;width:auto;background:#fff;color:#800020;border-color:#fff;padding:14px 26px;border-radius:10px;font-weight:800}
+.pg .cta .btn{display:inline-flex;flex-direction:row;flex:none;min-height:0;align-items:center;justify-content:center;gap:10px;width:auto;background:transparent;color:#fff;border:2px solid #fff;padding:15px 32px;border-radius:999px;font-weight:800;font-size:17px;box-shadow:none}
+.pg .cta .btn:hover{background:#fff;color:#800020;box-shadow:0 16px 34px rgba(0,0,0,.36)}
+.pg .cta .btn i{font-style:normal;transition:transform .2s ease}.pg .cta .btn:hover i{transform:translateX(6px)}
 .pg .cgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:start}
 .pg .cgrid .card{margin:0;border-radius:14px}
 .pg .infocard{padding:20px;margin-bottom:14px!important;display:flex;gap:14px;align-items:flex-start}
@@ -95,7 +97,7 @@ IC = {
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
 BTNS = '<div class="btns"><a class="btn" href="/#choose">Check dates &amp; book</a><a class="btn ghost" href="/contact/">Contact us</a></div>'
 def cta(h, p, label="Check dates &amp; book", href="/#choose"):
-    return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p><a class="btn" href="{href}">{label}</a></div></section>'
+    return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p><a class="btn" href="{href}">{label} <i>&rarr;</i></a></div></section>'
 def frame(img, alt, cap="", cover=False, w=700, h=525):
     c = f'<div class="cap">{e(cap)}</div>' if cap else ""
     return f'<div class="frame{" cover" if cover else ""}"><img src="/img/{img}" alt="{e(alt)}" width="{w}" height="{h}">{c}</div>'
