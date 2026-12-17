@@ -146,7 +146,7 @@ SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches."
       ("Retaining wall & slab prep", "Dig-outs and base preparation.", "svc-retaining-wall-slab-prep.jpg"),
       ("Soil, rubble & spoil moving", "Shift and load material around your site.", "svc-soil-rubble-spoil-moving.jpg"),
       ("Plumbing support", "Digging for pipe, water and sewer lines.", "svc-plumbing-support.jpg")]
-scards = "".join(f'<div class="sc"><span class="tg">Wet hire</span><img src="/img/{im}" alt="{e(t)}" width="700" height="525"><div class="t"><b>{e(t)}</b><span>{e(d)}</span></div></div>' for t, d, im in SC)
+scards = "".join(f'<div class="sc"><img src="/img/{im}" alt="{e(t)}" width="700" height="525"><div class="t"><b>{e(t)}</b><span>{e(d)}</span></div></div>' for t, d, im in SC)
 ATT = ["200 mm digging bucket", "400 mm digging bucket", "600 mm digging bucket", "1000 mm mud bucket", "Thumb grab", "Ripper", "Rake", "Quick hitch"]
 services = f"""<section class="ph"><div class="in hgrid">
 <div><div class="eyebrow">Our services</div>
