@@ -40,6 +40,7 @@ CSS = """<style>
 .pg .split.rev .frame{order:2}
 .pg .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
+.pg .thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
 .pg .ico{width:46px;height:46px;border-radius:12px;background:rgba(176,48,79,.16);display:grid;place-items:center;margin-bottom:14px}
 .pg .ico svg{width:24px;height:24px;stroke:var(--accent-light);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .pg ul.ticks{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:9px}
@@ -113,9 +114,9 @@ about = f"""<section class="ph"><div class="in">
 <section class="band"><div class="in">
 <div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
-<div class="card">{ico("truck")}<h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
-<div class="card">{ico("pin")}<h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
-<div class="card">{ico("tag")}<h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
+<div class="card"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
+<div class="card"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
+<div class="card"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
 </div></div></section>
 
 <section class="band alt"><div class="in split rev">
