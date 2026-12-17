@@ -51,9 +51,9 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
-    // The booking page lives at the home page; send any old /hire links there
+    // The About page is the home page; the booking page lives at /excavator-hire/. Send any old /hire links there
     if (url.pathname === "/hire" || url.pathname.startsWith("/hire/")) {
-      return Response.redirect("https://exoticearthworks.com.au/" + url.search + url.hash, 301);
+      return Response.redirect("https://exoticearthworks.com.au/excavator-hire/" + url.search + url.hash, 301);
     }
 
     if (url.pathname === "/api/send") {
