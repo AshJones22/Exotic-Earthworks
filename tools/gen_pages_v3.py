@@ -98,7 +98,8 @@ IC = {
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
 BTNS = ''
 def cta(h, p, label="Check dates &amp; book", href="/excavator-hire/#choose"):
-    return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p><a class="btn" href="{href}">{label} <i>&rarr;</i></a></div></section>'
+    b = f'<a class="btn" href="{href}">{label} <i>&rarr;</i></a>' if label else ""
+    return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p>{b}</div></section>'
 def frame(img, alt, cap="", cover=False, w=700, h=525):
     c = f'<div class="cap">{e(cap)}</div>' if cap else ""
     return f'<div class="frame{" cover" if cover else ""}"><img src="/img/{img}" alt="{e(alt)}" width="{w}" height="{h}">{c}</div>'
@@ -142,7 +143,7 @@ SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches."
       ("Tree stump & hedge removal", "Dig out and clear tree stumps, hedges and roots.", "svc-tree-stump-hedge-removal.jpg"),
       ("Levelling & site prep", "Shape yards and prepare for slabs, sheds and paving.", "svc-levelling-site-prep.jpg"),
       ("Post holes & footings", "Fences, decks, pergolas and posts.", "svc-post-holes-footings.jpg"),
-      ("Garden beds & landscaping", "Shaping, turf removal and moving soil.", "photo-12.jpg"),
+      ("Garden beds & landscaping", "Shaping, turf removal and moving soil.", "about-3.jpg"),
       ("Retaining wall & slab prep", "Dig-outs and base preparation.", "svc-retaining-wall-slab-prep.jpg"),
       ("Soil, rubble & spoil moving", "Shift and load material around your site.", "svc-soil-rubble-spoil-moving.jpg"),
       ("Plumbing support", "Digging for pipe, water and sewer lines.", "svc-plumbing-support.jpg")]
@@ -162,7 +163,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div class="eyebrow">Range of services</div><h2>Others services provided</h2>
 <p class="muted" style="max-width:640px">Tell us about your job and we&rsquo;ll send a free quote. Not on the list? Ask us our team.</p>
 <div class="sgrid">{scards}</div>
-<div class="btns" style="margin-top:26px"><a class="btn" href="/excavator-hire/#choose">Request a free quote</a></div>
+<div class="btns" style="margin-top:48px"><a class="btn" style="flex-direction:column;padding:12px 30px" href="/excavator-hire/#choose">Request a quote<small style="display:block;font-size:11px;color:#c9c9d0;margin-top:3px">Get a reply within 24 hours</small></a></div>
 </div></section>
 
 <section class="band"><div class="in split">
@@ -175,7 +176,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div class="btns" style="margin-top:22px"><a class="btn" href="/excavator-hire/#choose">Check dates &amp; book</a></div></div>
 </div></section>
 
-{cta("Let&rsquo;s get your job started", "Book dry hire online or ask for a free wet hire quote.")}"""
+{cta("Let&rsquo;s get your job started", "Contact us for a quote or book for excavator hire online", label=None)}"""
 
 # ---------------- CONTACT ----------------
 FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
