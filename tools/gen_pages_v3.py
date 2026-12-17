@@ -142,7 +142,7 @@ SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches."
       ("Tree stump & hedge removal", "Dig out and clear tree stumps, hedges and roots.", "svc-tree-stump-hedge-removal.jpg"),
       ("Levelling & site prep", "Shape yards and prepare for slabs, sheds and paving.", "svc-levelling-site-prep.jpg"),
       ("Post holes & footings", "Fences, decks, pergolas and posts.", "svc-post-holes-footings.jpg"),
-      ("Garden beds & landscaping", "Shaping, turf removal and moving soil.", "photo-12.jpg"),
+      ("Garden beds & landscaping", "Shaping, turf removal and moving soil.", "about-3.jpg"),
       ("Retaining wall & slab prep", "Dig-outs and base preparation.", "svc-retaining-wall-slab-prep.jpg"),
       ("Soil, rubble & spoil moving", "Shift and load material around your site.", "svc-soil-rubble-spoil-moving.jpg"),
       ("Plumbing support", "Digging for pipe, water and sewer lines.", "svc-plumbing-support.jpg")]
