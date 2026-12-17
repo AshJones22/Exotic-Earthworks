@@ -159,8 +159,8 @@ services = f"""<section class="ph"><div class="in hgrid">
 {EXP}
 
 <section class="band alt"><div class="in">
-<div class="eyebrow">Wet hire</div><h2>Jobs we do with an operator</h2>
-<p class="muted" style="max-width:640px">Tell us about your job and we&rsquo;ll send a free quote. Not on the list? Ask us, we&rsquo;ll let you know if we can help.</p>
+<div class="eyebrow">Range of services</div><h2>Others services provided</h2>
+<p class="muted" style="max-width:640px">Tell us about your job and we&rsquo;ll send a free quote. Not on the list? Ask us our team.</p>
 <div class="sgrid">{scards}</div>
 <div class="btns" style="margin-top:26px"><a class="btn" href="/excavator-hire/#choose">Request a free quote</a></div>
 </div></section>
