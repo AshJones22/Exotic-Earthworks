@@ -210,7 +210,8 @@ contact = f"""<section class="ph sm"><div class="in">
 <section class="band alt"><div class="in" style="max-width:820px">
 <div class="eyebrow">Quick answers</div><h2>Before you ask</h2>
 {"".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in FAQ)}
-</div></section>"""
+</div></section>
+<section class="cta" aria-hidden="true"><div class="in" style="min-height:150px"></div></section>"""
 
 # Only the About page is live, as the home page. (Services and Contact are kept above for later.)
 booking = open(f"{ROOT}/public/excavator-hire/index.html", encoding="utf-8").read()
