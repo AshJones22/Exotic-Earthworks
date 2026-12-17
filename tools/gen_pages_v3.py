@@ -40,7 +40,7 @@ CSS = """<style>
 .pg .split.rev .frame{order:2}
 .pg .feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
-.pg .thumb{width:150px;height:150px;border-radius:14px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
+.pg .thumb{width:170px;height:170px;border-radius:14px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
 .pg .feat{align-items:stretch}
 .pg .feat a.card.lk{display:block;color:var(--text);text-decoration:none;cursor:pointer}
 .pg .feat a.card.lk h3{color:var(--text)}
@@ -236,7 +236,7 @@ page = page.replace('<main class="wrap">', '<main class="pg">', 1)
 open(f"{ROOT}/public/index.html", "w", encoding="utf-8").write(page)
 print("wrote home (About)")
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/", g.SITE + "/contact/"]) + "</urlset>\n"
+    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/", g.SITE + "/services/", g.SITE + "/contact/"]) + "</urlset>\n"
 open(f"{ROOT}/public/sitemap.xml", "w", encoding="utf-8").write(sm)
 
 
@@ -250,6 +250,14 @@ _c = _c.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', 
 os.makedirs(f"{ROOT}/public/contact", exist_ok=True)
 open(f"{ROOT}/public/contact/index.html", "w", encoding="utf-8").write(_c)
 print("wrote contact")
+
+
+SERVICES_DESC = "Earthworks services and mini excavator hire across Sydney and the Central Coast: construction, landscaping, plumbing, dry hire and wet hire with an operator."
+_s = g.shell("services", "Earthworks Services & Excavator Hire | Exotic Earthworks", SERVICES_DESC, services, "")
+_s = _s.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
+os.makedirs(f"{ROOT}/public/services", exist_ok=True)
+open(f"{ROOT}/public/services/index.html", "w", encoding="utf-8").write(_s)
+print("wrote services")
 
 
 def _prev(s):
