@@ -111,7 +111,7 @@ about = f"""<section class="ph"><div class="in">
 </div></section>
 
 <section class="band"><div class="in">
-<div class="eyebrow">Our experience</div><h2>Over 10 years on the tools</h2>
+<div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
 <div class="card">{ico("truck")}<h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
 <div class="card">{ico("pin")}<h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
