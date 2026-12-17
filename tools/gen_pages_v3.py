@@ -124,9 +124,9 @@ about = f"""<section class="ph"><div class="in">
 <section class="band"><div class="in">
 <div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
-<a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
-<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
-<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
+<div class="card"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
+<div class="card"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
+<div class="card"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
 <a class="card lk" href="/excavator-hire/"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
