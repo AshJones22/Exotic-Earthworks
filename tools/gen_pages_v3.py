@@ -179,10 +179,10 @@ services = f"""<section class="ph"><div class="in hgrid">
 {cta("Let&rsquo;s get your job started", "Contact us for a quote or book for excavator hire online", label=None)}"""
 
 # ---------------- CONTACT ----------------
-FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
-       ("Do you deliver?", "Yes, across Sydney and the Central Coast. Drop off is $50 within Sydney metro (postcodes 2000 to 2234) and $75 outside (Central Coast and Surroundings)."),
-       ("Can I hire an operator?", "Yes. Wet hire means we bring the machine and an experienced operator. Tell us about the job and we&rsquo;ll send a free quote."),
-       ("What if I need to cancel?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
+FAQ = [("How much is excavator hire (dry hire)?", "From $100 per day (2 day minimum)"),
+       ("Do you deliver?", "Yes, we deliver across Sydney &amp; Central Coast including surrounding suburbs. Please fill out hire for delivery fee information."),
+       ("What services do you offer?", "Please see our services page and get in contact with our friendly team for a quote, we are able to match all prices according to your budget."),
+       ("What if I need to cancel a excavator hire booking?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
 form = """<div class="card" style="padding:26px"><h3 style="font-size:22px;margin-bottom:2px">Send an enquiry</h3><p class="muted" style="margin:0">We&rsquo;ll get back to you as soon as we can.</p><form id="cf" novalidate>
 <label for="cname">Name</label><input type="text" id="cname" autocomplete="name">
 <label for="cphone">Mobile (optional)</label><input type="tel" id="cphone" autocomplete="tel" inputmode="tel" placeholder="04XX XXX XXX">
@@ -211,7 +211,7 @@ contact = f"""<section class="ph sm"><div class="in">
 <div class="eyebrow">Quick answers</div><h2>Before you ask</h2>
 {"".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in FAQ)}
 </div></section>
-{cta("Ready to book?", "Pick your dates and pay your deposit online.")}"""
+<section class="cta" aria-hidden="true"><div class="in" style="min-height:150px"></div></section>"""
 
 # Only the About page is live, as the home page. (Services and Contact are kept above for later.)
 booking = open(f"{ROOT}/public/excavator-hire/index.html", encoding="utf-8").read()
