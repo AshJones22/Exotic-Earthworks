@@ -96,7 +96,7 @@ IC = {
  "share": '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.3"/><circle cx="18" cy="6" r="2.3"/><circle cx="18" cy="18" r="2.3"/><path d="M8 11l8-4M8 13l8 4"/></svg>',
 }
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
-BTNS = '<div class="btns"><a class="btn" href="/contact/">Contact us now regarding your needs</a></div>'
+BTNS = ''
 def cta(h, p, label="Check dates &amp; book", href="/excavator-hire/#choose"):
     return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p><a class="btn" href="{href}">{label} <i>&rarr;</i></a></div></section>'
 def frame(img, alt, cap="", cover=False, w=700, h=525):
