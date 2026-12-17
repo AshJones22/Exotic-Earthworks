@@ -94,6 +94,7 @@ IC = {
  "pin": '<svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.7 6.5-11a6.5 6.5 0 1 0-13 0C5.5 15.3 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg>',
  "phone": '<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>',
  "share": '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.3"/><circle cx="18" cy="6" r="2.3"/><circle cx="18" cy="18" r="2.3"/><path d="M8 11l8-4M8 13l8 4"/></svg>',
+ "mail": '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
 }
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
 BTNS = ''
@@ -199,8 +200,10 @@ contact = f"""<section class="ph sm"><div class="in">
 
 <section class="band" style="padding-top:28px"><div class="in cgrid">
 <div>{form}
-<div class="card infocard" style="margin-top:18px">{ico("phone")}<div style="flex:1;min-width:0"><b>Call or text us</b><span class="muted">The quickest way to reach us.</span><span id="cnum" style="display:none;font-size:22px;font-weight:800;margin-top:6px;white-space:nowrap"></span><span class="btns" style="margin-top:12px;gap:10px;flex-wrap:nowrap"><a class="btn" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ccall" href="#" rel="nofollow">Call us now</a><a class="btn ghost" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ctext" href="#" rel="nofollow">Text us now</a></span></div></div></div>
+</div>
 <div>
+<div class="card infocard">{ico("phone")}<div style="flex:1;min-width:0"><b>Call or text us</b><span class="muted">The quickest way to reach us.</span><span id="cnum" style="display:none;font-size:22px;font-weight:800;margin-top:6px;white-space:nowrap"></span><span class="btns" style="margin-top:12px;gap:10px;flex-wrap:nowrap"><a class="btn" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ccall" href="#" rel="nofollow">Call us now</a><a class="btn ghost" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ctext" href="#" rel="nofollow">Text us now</a></span></div></div>
+<div class="card infocard">{ico("mail")}<div><b>Email us</b><span class="muted"><a href="mailto:admin@exoticearthworks.com.au">admin@ExoticEarthworks.com.au</a></span></div></div>
 <div class="card infocard">{ico("share")}<div><b>Follow us</b><span class="muted"><a href="{g.FB}" target="_blank" rel="noopener">Facebook</a> &middot; <a href="{g.IG}" target="_blank" rel="noopener">Instagram</a></span></div></div>
 <div class="card infocard">{ico("pin")}<div><b>Service area</b><span class="muted">Sydney &amp; Central Coast (Surrounding Suburbs)</span></div></div>
 {frame("photo-10.jpg","Exotic Earthworks mini excavator","Ready for your next job")}
