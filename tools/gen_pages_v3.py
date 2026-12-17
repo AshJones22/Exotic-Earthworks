@@ -40,7 +40,7 @@ CSS = """<style>
 .pg .split.rev .frame{order:2}
 .pg .feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
-.pg .thumb{width:96px;height:96px;border-radius:14px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
+.pg .thumb{width:128px;height:128px;border-radius:14px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
 .pg .feat{align-items:stretch}
 .pg .feat a.card.lk{display:block;color:var(--text);text-decoration:none;cursor:pointer}
 .pg .feat a.card.lk h3{color:var(--text)}
