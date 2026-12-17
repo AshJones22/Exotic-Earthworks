@@ -182,7 +182,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 {cta("Let&rsquo;s get your job started", "Book dry hire online or ask for a free wet hire quote.")}"""
 
 # ---------------- CONTACT ----------------
-FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum) plus a $250 deposit that comes off your total hire cost."),
+FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
        ("Do you deliver?", "Yes, across Sydney and the Central Coast. Drop off is $50 within Sydney metro (postcodes 2000 to 2234) and $75 outside it."),
        ("Can I hire an operator?", "Yes. Wet hire means we bring the machine and an experienced operator. Tell us about the job and we&rsquo;ll send a free quote."),
        ("What if I need to cancel?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
