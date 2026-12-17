@@ -183,7 +183,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 
 # ---------------- CONTACT ----------------
 FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
-       ("Do you deliver?", "Yes, across Sydney and the Central Coast. Drop off is $50 within Sydney metro (postcodes 2000 to 2234) and $75 outside it."),
+       ("Do you deliver?", "Yes, across Sydney and the Central Coast. Drop off is $50 within Sydney metro (postcodes 2000 to 2234) and $75 outside (Central Coast and Surroundings)."),
        ("Can I hire an operator?", "Yes. Wet hire means we bring the machine and an experienced operator. Tell us about the job and we&rsquo;ll send a free quote."),
        ("What if I need to cancel?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
 form = """<div class="card" style="padding:26px"><h3 style="font-size:22px;margin-bottom:2px">Send an enquiry</h3><p class="muted" style="margin:0">We&rsquo;ll get back to you as soon as we can.</p><form id="cf" novalidate>
