@@ -175,7 +175,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div class="btns" style="margin-top:22px"><a class="btn" href="/excavator-hire/#choose">Check dates &amp; book</a></div></div>
 </div></section>
 
-{cta("Let&rsquo;s get your job started", "Book dry hire online or ask for a free wet hire quote.")}"""
+{cta("Let&rsquo;s get your job started", "Contact us for a quote or book for excavator hire online")}"""
 
 # ---------------- CONTACT ----------------
 FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
