@@ -41,8 +41,11 @@ CSS = """<style>
 .pg .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
 .pg .thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
-.pg .thumb{position:relative;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease;transform-origin:top left;cursor:zoom-in}
-.pg .thumb:hover{transform:scale(2.6);z-index:5;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.pg .feat{align-items:start}
+.pg .feat .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
+.pg .feat .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.45);border-color:rgba(176,48,79,.55)}
+.pg .thumb{transition:width .35s cubic-bezier(.2,.7,.2,1),height .35s cubic-bezier(.2,.7,.2,1)}
+.pg .feat .card:hover .thumb{width:100%;height:190px}
 .pg .ico{width:46px;height:46px;border-radius:12px;background:rgba(176,48,79,.16);display:grid;place-items:center;margin-bottom:14px}
 .pg .ico svg{width:24px;height:24px;stroke:var(--accent-light);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .pg ul.ticks{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:9px}
