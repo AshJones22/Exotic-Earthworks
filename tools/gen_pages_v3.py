@@ -190,7 +190,7 @@ form = """<div class="card" style="padding:26px"><h3 style="font-size:22px;margi
 <label for="cname">Name</label><input type="text" id="cname" autocomplete="name">
 <label for="cphone">Mobile (optional)</label><input type="tel" id="cphone" autocomplete="tel" inputmode="tel" placeholder="04XX XXX XXX">
 <label for="cemail">Email</label><input type="email" id="cemail" autocomplete="email">
-<label for="cmsgtxt">Message</label><textarea id="cmsgtxt" rows="5" maxlength="2000" placeholder="e.g. Do you deliver to Terrigal next weekend?"></textarea>
+<label for="cmsgtxt">Message</label><textarea id="cmsgtxt" rows="8" maxlength="2000" placeholder="e.g.&#10;How much would it cost to dig a pool 4m x 6m x 2m?&#10;How much will it cost to build garden beds?&#10;Can you do excavator delivery to Terrigal next weekend?"></textarea>
 <p style="margin:18px 0 0"><button class="btn" type="submit" id="csend" style="border-radius:10px;padding:14px 26px">Send enquiry</button></p>
 <div id="cmsg" role="status"></div>
 </form></div>"""
