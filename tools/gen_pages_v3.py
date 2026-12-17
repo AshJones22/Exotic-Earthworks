@@ -201,9 +201,9 @@ contact = f"""<section class="ph sm"><div class="in">
 </div></section>
 
 <section class="band" style="padding-top:28px"><div class="in cgrid">
-<div>{form}</div>
+<div>{form}
+<div class="card infocard" style="margin-top:18px">{ico("phone")}<div style="flex:1;min-width:0"><b>Call or text us</b><span class="muted">The quickest way to reach us.</span><span id="cnum" style="display:none;font-size:22px;font-weight:800;margin-top:6px;white-space:nowrap"></span><span class="btns" style="margin-top:12px;gap:10px;flex-wrap:nowrap"><a class="btn" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ccall" href="#" rel="nofollow">Call us now</a><a class="btn ghost" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ctext" href="#" rel="nofollow">Text us now</a></span></div></div></div>
 <div>
-<div class="card infocard">{ico("phone")}<div style="flex:1;min-width:0"><b>Call or text us</b><span class="muted">The quickest way to reach us.</span><span style="display:block;font-size:22px;font-weight:800;margin-top:6px;white-space:nowrap">0459 069 986</span><span class="btns" style="margin-top:12px;gap:10px;flex-wrap:nowrap"><a class="btn" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" href="tel:0459069986">Call us now</a><a class="btn ghost" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" href="sms:0459069986">Text us now</a></span></div></div>
 <div class="card infocard">{ico("share")}<div><b>Follow us</b><span class="muted"><a href="{g.FB}" target="_blank" rel="noopener">Facebook</a> &middot; <a href="{g.IG}" target="_blank" rel="noopener">Instagram</a></span></div></div>
 <div class="card infocard">{ico("pin")}<div><b>Service area</b><span class="muted">Sydney &amp; Central Coast. Based in Londonderry.</span></div></div>
 {frame("photo-10.jpg","Exotic Earthworks mini excavator","Ready for your next job")}
@@ -235,6 +235,9 @@ open(f"{ROOT}/public/sitemap.xml", "w", encoding="utf-8").write(sm)
 
 
 # ---- Preview only: Services and Contact pages (not published to public/ yet) ----
+REVEAL = r'''<script>(function(){var P=atob("MDQ1OTA2OTk4Ng=="),n=document.getElementById("cnum");function show(){n.textContent=P.replace(/(\d{4})(\d{3})(\d{3})/,"$1 $2 $3");n.style.display="block"}document.getElementById("ccall").addEventListener("click",function(e){e.preventDefault();show();location.href="tel:"+P});document.getElementById("ctext").addEventListener("click",function(e){e.preventDefault();show();location.href="sms:"+P})})()</script>'''
+
+
 def _prev(s):
     s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?</script>", "", s, flags=re.S)
     s = s.replace("<i>Our services</i>", '<i><a href="services.html">Our services</a></i>').replace("<i>Contact us</i>", '<i><a href="contact.html">Contact us</a></i>')
@@ -250,7 +253,7 @@ if "--preview" in sys.argv:
     os.makedirs(PREVIEW, exist_ok=True)
     for nm, ti, de, bd, sc in [
         ("services", "Our Services | Exotic Earthworks", "Services", services, ""),
-        ("contact", "Contact Us | Exotic Earthworks", "Contact", contact, g.cscript)]:
+        ("contact", "Contact Us | Exotic Earthworks", "Contact", contact, g.cscript + REVEAL)]:
         pg = g.shell(nm, ti, de, bd, sc)
         pg = pg.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
         open(f"{PREVIEW}/{nm}.html", "w", encoding="utf-8").write(_prev(pg))
