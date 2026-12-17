@@ -179,7 +179,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 {cta("Let&rsquo;s get your job started", "Contact us for a quote or book for excavator hire online", label=None)}"""
 
 # ---------------- CONTACT ----------------
-FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
+FAQ = [("How much is excavator hire (dry hire)?", "From $100 per day (2 day minimum)"),
        ("Do you deliver?", "Yes, we deliver across Sydney &amp; Central Coast including surrounding suburbs. Please fill out hire for delivery fee information."),
        ("What services do you offer?", "Please see our services page and get in contact with our friendly team for a quote, we are able to match all prices according to your budget."),
        ("What if I need to cancel a excavator hire booking?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
