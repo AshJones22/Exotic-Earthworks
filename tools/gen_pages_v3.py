@@ -124,9 +124,9 @@ about = f"""<section class="ph"><div class="in">
 <section class="band"><div class="in">
 <div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
-<a class="card lk" href="{g.MSG}" target="_blank" rel="noopener"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
-<a class="card lk" href="{g.MSG}" target="_blank" rel="noopener"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
-<a class="card lk" href="{g.MSG}" target="_blank" rel="noopener"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
 <a class="card lk" href="/excavator-hire/#choose"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
@@ -230,12 +230,20 @@ page = page.replace('<main class="wrap">', '<main class="pg">', 1)
 open(f"{ROOT}/public/index.html", "w", encoding="utf-8").write(page)
 print("wrote home (About)")
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/"]) + "</urlset>\n"
+    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/", g.SITE + "/contact/"]) + "</urlset>\n"
 open(f"{ROOT}/public/sitemap.xml", "w", encoding="utf-8").write(sm)
 
 
 # ---- Preview only: Services and Contact pages (not published to public/ yet) ----
 REVEAL = r'''<script>(function(){var P=atob("MDQ1OTA2OTk4Ng=="),n=document.getElementById("cnum");function show(){n.textContent=P.replace(/(\d{4})(\d{3})(\d{3})/,"$1 $2 $3");n.style.display="block"}document.getElementById("ccall").addEventListener("click",function(e){e.preventDefault();show();location.href="tel:"+P});document.getElementById("ctext").addEventListener("click",function(e){e.preventDefault();show();location.href="sms:"+P})})()</script>'''
+
+
+CONTACT_DESC = "Contact Exotic Earthworks for mini excavator hire and quotes across Sydney and the Central Coast. Call, text or send an enquiry."
+_c = g.shell("contact", "Contact Us | Exotic Earthworks", CONTACT_DESC, contact, g.cscript + REVEAL)
+_c = _c.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
+os.makedirs(f"{ROOT}/public/contact", exist_ok=True)
+open(f"{ROOT}/public/contact/index.html", "w", encoding="utf-8").write(_c)
+print("wrote contact")
 
 
 def _prev(s):
