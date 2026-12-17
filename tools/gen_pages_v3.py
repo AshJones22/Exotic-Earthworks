@@ -40,7 +40,7 @@ CSS = """<style>
 .pg .split.rev .frame{order:2}
 .pg .feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
-.pg .thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
+.pg .thumb{width:170px;height:170px;border-radius:14px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
 .pg .feat{align-items:stretch}
 .pg .feat a.card.lk{display:block;color:var(--text);text-decoration:none;cursor:pointer}
 .pg .feat a.card.lk h3{color:var(--text)}
@@ -96,7 +96,7 @@ IC = {
  "share": '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.3"/><circle cx="18" cy="6" r="2.3"/><circle cx="18" cy="18" r="2.3"/><path d="M8 11l8-4M8 13l8 4"/></svg>',
 }
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
-BTNS = '<div class="btns"><a class="btn" href="/excavator-hire/#choose">Check dates &amp; book</a><a class="btn ghost" href="/contact/">Contact us</a></div>'
+BTNS = ''
 def cta(h, p, label="Check dates &amp; book", href="/excavator-hire/#choose"):
     return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p><a class="btn" href="{href}">{label} <i>&rarr;</i></a></div></section>'
 def frame(img, alt, cap="", cover=False, w=700, h=525):
@@ -127,10 +127,14 @@ about = f"""<section class="ph"><div class="in">
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
-<a class="card lk" href="/excavator-hire/#choose"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
+<a class="card lk" href="/excavator-hire/"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
 {cta("Ready to book?", "Check your dates and lock them in with a deposit. Questions first? We&rsquo;re happy to help.")}"""
+
+_m = re.search(r'<section class="band"><div class="in">\n<div class="eyebrow">Our experience</div>.*?</section>', about, re.S)
+assert _m, "experience section not found"
+EXP = _m.group(0)
 
 # ---------------- SERVICES ----------------
 SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches.", "photo-01.jpg"),
@@ -146,11 +150,13 @@ scards = "".join(f'<div class="sc"><span class="tg">Wet hire</span><img src="/im
 ATT = ["200 mm digging bucket", "400 mm digging bucket", "600 mm digging bucket", "1000 mm mud bucket", "Thumb grab", "Ripper", "Rake", "Quick hitch"]
 services = f"""<section class="ph"><div class="in hgrid">
 <div><div class="eyebrow">Our services</div>
-<h1>Excavation services for homes and job sites</h1>
+<h1>Earthworks Services &amp; Excavator Hire</h1>
 <p class="lead">Have our experienced operator do the job with wet hire, or hire the machine yourself with dry hire. Wet hire is quoted per job and quotes are free.</p>
 {BTNS}</div>
 {frame("photo-14.jpg","Excavator digging a trench along a lawn","",cover=True,w=627,h=350)}
 </div></section>
+
+{EXP}
 
 <section class="band alt"><div class="in">
 <div class="eyebrow">Wet hire</div><h2>Jobs we do with an operator</h2>
@@ -230,7 +236,7 @@ page = page.replace('<main class="wrap">', '<main class="pg">', 1)
 open(f"{ROOT}/public/index.html", "w", encoding="utf-8").write(page)
 print("wrote home (About)")
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/", g.SITE + "/contact/"]) + "</urlset>\n"
+    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/", g.SITE + "/services/", g.SITE + "/contact/"]) + "</urlset>\n"
 open(f"{ROOT}/public/sitemap.xml", "w", encoding="utf-8").write(sm)
 
 
@@ -244,6 +250,14 @@ _c = _c.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', 
 os.makedirs(f"{ROOT}/public/contact", exist_ok=True)
 open(f"{ROOT}/public/contact/index.html", "w", encoding="utf-8").write(_c)
 print("wrote contact")
+
+
+SERVICES_DESC = "Earthworks services and mini excavator hire across Sydney and the Central Coast: construction, landscaping, plumbing, dry hire and wet hire with an operator."
+_s = g.shell("services", "Earthworks Services & Excavator Hire | Exotic Earthworks", SERVICES_DESC, services, "")
+_s = _s.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
+os.makedirs(f"{ROOT}/public/services", exist_ok=True)
+open(f"{ROOT}/public/services/index.html", "w", encoding="utf-8").write(_s)
+print("wrote services")
 
 
 def _prev(s):
