@@ -98,7 +98,8 @@ IC = {
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
 BTNS = ''
 def cta(h, p, label="Check dates &amp; book", href="/excavator-hire/#choose"):
-    return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p><a class="btn" href="{href}">{label} <i>&rarr;</i></a></div></section>'
+    b = f'<a class="btn" href="{href}">{label} <i>&rarr;</i></a>' if label else ""
+    return f'<section class="cta"><div class="in"><h2>{h}</h2><p>{p}</p>{b}</div></section>'
 def frame(img, alt, cap="", cover=False, w=700, h=525):
     c = f'<div class="cap">{e(cap)}</div>' if cap else ""
     return f'<div class="frame{" cover" if cover else ""}"><img src="/img/{img}" alt="{e(alt)}" width="{w}" height="{h}">{c}</div>'
@@ -175,7 +176,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div class="btns" style="margin-top:22px"><a class="btn" href="/excavator-hire/#choose">Check dates &amp; book</a></div></div>
 </div></section>
 
-{cta("Let&rsquo;s get your job started", "Contact us for a quote or book for excavator hire online")}"""
+{cta("Let&rsquo;s get your job started", "Contact us for a quote or book for excavator hire online", label=None)}"""
 
 # ---------------- CONTACT ----------------
 FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
