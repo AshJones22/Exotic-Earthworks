@@ -92,6 +92,7 @@ IC = {
  "truck": '<svg viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>',
  "msg": '<svg viewBox="0 0 24 24"><path d="M4 5.5h16v10.5H9.5L5 20v-4H4z"/></svg>',
  "pin": '<svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.7 6.5-11a6.5 6.5 0 1 0-13 0C5.5 15.3 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg>',
+ "phone": '<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>',
  "share": '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.3"/><circle cx="18" cy="6" r="2.3"/><circle cx="18" cy="18" r="2.3"/><path d="M8 11l8-4M8 13l8 4"/></svg>',
 }
 def ico(k): return f'<div class="ico">{IC[k]}</div>'
@@ -123,9 +124,9 @@ about = f"""<section class="ph"><div class="in">
 <section class="band"><div class="in">
 <div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
-<a class="card lk" href="{g.MSG}" target="_blank" rel="noopener"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
-<a class="card lk" href="{g.MSG}" target="_blank" rel="noopener"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
-<a class="card lk" href="{g.MSG}" target="_blank" rel="noopener"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
 <a class="card lk" href="/excavator-hire/#choose"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
@@ -181,15 +182,15 @@ services = f"""<section class="ph"><div class="in hgrid">
 {cta("Let&rsquo;s get your job started", "Book dry hire online or ask for a free wet hire quote.")}"""
 
 # ---------------- CONTACT ----------------
-FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum) plus a $250 deposit that comes off your total hire cost."),
-       ("Do you deliver?", "Yes, across Sydney and the Central Coast. Drop off is $50 within Sydney metro (postcodes 2000 to 2234) and $75 outside it."),
+FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
+       ("Do you deliver?", "Yes, across Sydney and the Central Coast. Drop off is $50 within Sydney metro (postcodes 2000 to 2234) and $75 outside (Central Coast and Surroundings)."),
        ("Can I hire an operator?", "Yes. Wet hire means we bring the machine and an experienced operator. Tell us about the job and we&rsquo;ll send a free quote."),
        ("What if I need to cancel?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
 form = """<div class="card" style="padding:26px"><h3 style="font-size:22px;margin-bottom:2px">Send an enquiry</h3><p class="muted" style="margin:0">We&rsquo;ll get back to you as soon as we can.</p><form id="cf" novalidate>
 <label for="cname">Name</label><input type="text" id="cname" autocomplete="name">
 <label for="cphone">Mobile (optional)</label><input type="tel" id="cphone" autocomplete="tel" inputmode="tel" placeholder="04XX XXX XXX">
 <label for="cemail">Email</label><input type="email" id="cemail" autocomplete="email">
-<label for="cmsgtxt">Message</label><textarea id="cmsgtxt" rows="5" maxlength="2000" placeholder="e.g. Do you deliver to Terrigal next weekend?"></textarea>
+<label for="cmsgtxt">Message</label><textarea id="cmsgtxt" rows="8" maxlength="2000" placeholder="e.g.&#10;How much would it cost to dig a pool 4m x 6m x 2m?&#10;How much will it cost to build garden beds?&#10;Can you do excavator delivery to Terrigal next weekend?"></textarea>
 <p style="margin:18px 0 0"><button class="btn" type="submit" id="csend" style="border-radius:10px;padding:14px 26px">Send enquiry</button></p>
 <div id="cmsg" role="status"></div>
 </form></div>"""
@@ -200,9 +201,9 @@ contact = f"""<section class="ph sm"><div class="in">
 </div></section>
 
 <section class="band" style="padding-top:28px"><div class="in cgrid">
-<div>{form}</div>
+<div>{form}
+<div class="card infocard" style="margin-top:18px">{ico("phone")}<div style="flex:1;min-width:0"><b>Call or text us</b><span class="muted">The quickest way to reach us.</span><span id="cnum" style="display:none;font-size:22px;font-weight:800;margin-top:6px;white-space:nowrap"></span><span class="btns" style="margin-top:12px;gap:10px;flex-wrap:nowrap"><a class="btn" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ccall" href="#" rel="nofollow">Call us now</a><a class="btn ghost" style="min-width:0;flex:1 1 0;padding:12px 8px;min-height:50px;white-space:nowrap" id="ctext" href="#" rel="nofollow">Text us now</a></span></div></div></div>
 <div>
-<div class="card infocard">{ico("msg")}<div><b>Facebook Messenger</b><span class="muted">The quickest way to reach us.</span><br><a class="btn" href="{g.MSG}" target="_blank" rel="noopener">Open Messenger</a></div></div>
 <div class="card infocard">{ico("share")}<div><b>Follow us</b><span class="muted"><a href="{g.FB}" target="_blank" rel="noopener">Facebook</a> &middot; <a href="{g.IG}" target="_blank" rel="noopener">Instagram</a></span></div></div>
 <div class="card infocard">{ico("pin")}<div><b>Service area</b><span class="muted">Sydney &amp; Central Coast. Based in Londonderry.</span></div></div>
 {frame("photo-10.jpg","Exotic Earthworks mini excavator","Ready for your next job")}
@@ -229,5 +230,41 @@ page = page.replace('<main class="wrap">', '<main class="pg">', 1)
 open(f"{ROOT}/public/index.html", "w", encoding="utf-8").write(page)
 print("wrote home (About)")
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/"]) + "</urlset>\n"
+    f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/", g.SITE + "/contact/"]) + "</urlset>\n"
 open(f"{ROOT}/public/sitemap.xml", "w", encoding="utf-8").write(sm)
+
+
+# ---- Preview only: Services and Contact pages (not published to public/ yet) ----
+REVEAL = r'''<script>(function(){var P=atob("MDQ1OTA2OTk4Ng=="),n=document.getElementById("cnum");function show(){n.textContent=P.replace(/(\d{4})(\d{3})(\d{3})/,"$1 $2 $3");n.style.display="block"}document.getElementById("ccall").addEventListener("click",function(e){e.preventDefault();show();location.href="tel:"+P});document.getElementById("ctext").addEventListener("click",function(e){e.preventDefault();show();location.href="sms:"+P})})()</script>'''
+
+
+CONTACT_DESC = "Contact Exotic Earthworks for mini excavator hire and quotes across Sydney and the Central Coast. Call, text or send an enquiry."
+_c = g.shell("contact", "Contact Us | Exotic Earthworks", CONTACT_DESC, contact, g.cscript + REVEAL)
+_c = _c.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
+os.makedirs(f"{ROOT}/public/contact", exist_ok=True)
+open(f"{ROOT}/public/contact/index.html", "w", encoding="utf-8").write(_c)
+print("wrote contact")
+
+
+def _prev(s):
+    s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?</script>", "", s, flags=re.S)
+    s = s.replace("<i>Our services</i>", '<i><a href="services.html">Our services</a></i>').replace("<i>Contact us</i>", '<i><a href="contact.html">Contact us</a></i>')
+    for k in ("services", "contact"):
+        s = s.replace(f'href="/{k}/"', f'href="{k}.html"')
+    s = s.replace('href="/excavator-hire/#choose"', 'href="excavator-hire.html#choose"').replace('href="/excavator-hire/"', 'href="excavator-hire.html"').replace('href="/"', 'href="index.html"')
+    s = s.replace('location.replace("/excavator-hire/"', 'location.replace("excavator-hire.html"')
+    return s.replace('"/img/', '"img/').replace('src="/favicon', 'src="favicon').replace('href="/favicon', 'href="favicon')
+
+
+import sys
+if "--preview" in sys.argv:
+    os.makedirs(PREVIEW, exist_ok=True)
+    for nm, ti, de, bd, sc in [
+        ("services", "Our Services | Exotic Earthworks", "Services", services, ""),
+        ("contact", "Contact Us | Exotic Earthworks", "Contact", contact, g.cscript + REVEAL)]:
+        pg = g.shell(nm, ti, de, bd, sc)
+        pg = pg.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
+        open(f"{PREVIEW}/{nm}.html", "w", encoding="utf-8").write(_prev(pg))
+    for nm, src in [("index", f"{ROOT}/public/index.html"), ("excavator-hire", f"{ROOT}/public/excavator-hire/index.html")]:
+        open(f"{PREVIEW}/{nm}.html", "w", encoding="utf-8").write(_prev(open(src, encoding="utf-8").read()))
+    print("preview written")
