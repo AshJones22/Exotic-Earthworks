@@ -38,7 +38,7 @@ CSS = """<style>
 .pg .stats b{display:block;font-size:30px;line-height:1.1;font-weight:800}.pg .stats span{font-size:13px;color:var(--muted)}
 .pg .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .pg .split.rev .frame{order:2}
-.pg .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.pg .feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
 .pg .thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
 .pg .feat{align-items:stretch}
@@ -80,8 +80,8 @@ CSS = """<style>
 .pg form label{display:block;margin-top:14px;font-weight:600;font-size:14px}.pg form input,.pg form textarea{width:100%}
 .pg #cmsg{margin-top:12px}
 .pg a:not(.btn):not(.sc){color:var(--accent-light);text-underline-offset:3px}
-@media(max-width:860px){.pg .hgrid,.pg .split,.pg .cgrid{grid-template-columns:1fr;gap:28px}.pg .split.rev .frame{order:0}.pg .feat{grid-template-columns:1fr}.pg .sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .steps4{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .stats div:nth-child(3){border-left:0}.pg .stats div:nth-child(n+3){border-top:1px solid var(--line)}.pg .band{padding:48px 0}.pg .ph{padding:36px 0 32px}}
-@media(max-width:520px){.pg .sgrid{gap:12px}.pg .sc .t b{font-size:15px}.pg .sc .t span{display:none}.pg .btns .btn{flex:1 1 100%}.pg .steps4{grid-template-columns:1fr}}
+@media(max-width:860px){.pg .hgrid,.pg .split,.pg .cgrid{grid-template-columns:1fr;gap:28px}.pg .split.rev .frame{order:0}.pg .feat{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .steps4{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .stats div:nth-child(3){border-left:0}.pg .stats div:nth-child(n+3){border-top:1px solid var(--line)}.pg .band{padding:48px 0}.pg .ph{padding:36px 0 32px}}
+@media(max-width:520px){.pg .feat{grid-template-columns:1fr}.pg .sgrid{gap:12px}.pg .sc .t b{font-size:15px}.pg .sc .t span{display:none}.pg .btns .btn{flex:1 1 100%}.pg .steps4{grid-template-columns:1fr}}
 </style>"""
 
 IC = {
@@ -124,15 +124,9 @@ about = f"""<section class="ph"><div class="in">
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
 <a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
+<a class="card lk" href="/#choose"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
-<section class="band alt"><div class="in split rev">
-{frame("photo-14.jpg","Excavator bucket digging a trench in a lawn",w=627,h=350)}
-<div><div class="eyebrow">Excavator hire</div><h2>Hire the machine, or hire us</h2>
-<p>Our 1.8 tonne mini excavator fits through tight access, and comes with a trailer, delivered to your site.</p>
-<ul class="ticks"><li>Dry hire from $100 per day</li><li>Wet hire with an experienced operator, free quotes</li><li>Eight attachments available</li></ul>
-<div class="chips"><span>Sydney</span><span>Central Coast</span></div></div>
-</div></section>
 {cta("Ready to book?", "Check your dates and lock them in with a deposit. Questions first? We&rsquo;re happy to help.")}"""
 
 # ---------------- SERVICES ----------------
