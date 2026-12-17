@@ -175,16 +175,6 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div class="btns" style="margin-top:22px"><a class="btn" href="/excavator-hire/#choose">Check dates &amp; book</a></div></div>
 </div></section>
 
-<section class="band alt"><div class="in">
-<div class="eyebrow">Booking</div><h2>How booking &amp; payments work</h2>
-<div class="steps4">
-<div><b>Select your hire dates</b></div>
-<div><b>Complete details on form</b></div>
-<div><b>Pay the deposit now to lock in your dates</b></div>
-<div><b>Pay remaining amount 24 hours before delivery or pick up</b></div>
-</div>
-<p class="muted" style="margin-top:18px">Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.</p>
-</div></section>
 {cta("Let&rsquo;s get your job started", "Book dry hire online or ask for a free wet hire quote.")}"""
 
 # ---------------- CONTACT ----------------
