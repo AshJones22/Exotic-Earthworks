@@ -222,7 +222,8 @@ ld = re.search(r'<script type="application/ld\+json">.*?</script>', booking, re.
 paid = '<script>if(/[?&]paid=1\\b/.test(location.search))location.replace("/excavator-hire/"+location.search+location.hash)</script>'
 TITLE = "Exotic Earthworks | Family Owned Excavator Hire &amp; Earthworks, Sydney &amp; Central Coast".replace("&amp;", "&")
 DESC = "Exotic Earthworks is a family owned business with over 10 years of experience in construction, landscaping and plumbing across Sydney and the Central Coast. Mini excavator hire from $100/day."
-page = g.shell("", TITLE, DESC, about, "", ld + "\n" + paid)
+ALIGN = "<script>(function(){var p=document.querySelector('.ph .lead'),n=document.querySelector('.lg3 i:last-child');function f(){if(!p||!n)return;if(innerWidth<=860){p.style.maxWidth='';return}var w=n.getBoundingClientRect().right-p.getBoundingClientRect().left;if(w>300)p.style.maxWidth=w+'px'}f();addEventListener('resize',f);addEventListener('load',f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})()</script>"
+page = g.shell("", TITLE, DESC, about, ALIGN, ld + "\n" + paid)
 page = page.replace("</head>", CSS + "\n</head>", 1)
 page = page.replace('<main class="wrap">', '<main class="pg">', 1)
 open(f"{ROOT}/public/index.html", "w", encoding="utf-8").write(page)
