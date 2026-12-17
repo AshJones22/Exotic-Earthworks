@@ -3,7 +3,7 @@
 // (booking + quote emails to the verified business inbox via Cloudflare Email Routing).
 import { EmailMessage } from "cloudflare:email";
 
-const OWNER = "ashveer.sewlal@gmail.com";
+const OWNER = "exoticearthworks@gmail.com";
 const FROM_ADDR = "bookings@exoticearthworks.com.au";
 const FROM_NAME = "Exotic Earthworks Website";
 const MAX = 20000;

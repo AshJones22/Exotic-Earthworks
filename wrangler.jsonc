@@ -11,7 +11,7 @@
   },
   // Booking and quote emails go to the verified business inbox only.
   "send_email": [
-    { "name": "OWNER_EMAIL", "destination_address": "ashveer.sewlal@gmail.com" }
+    { "name": "OWNER_EMAIL", "destination_address": "exoticearthworks@gmail.com" }
   ],
   // Root domain serves the site; www (any protocol) is caught by the Worker and redirected to https://exoticearthworks.com.au
   "routes": [

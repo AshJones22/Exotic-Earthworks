@@ -4,7 +4,7 @@
 - [x] Website live at exoticearthworks.com.au (www redirects to it)
 - [x] Auto-publish from GitHub to Cloudflare
 - [x] Square $250 deposit link + "Payment Received" banner (?paid=1)
-- [x] Booking + quote emails to ashveer.sewlal@gmail.com (Cloudflare Email Routing)
+- [x] Booking + quote emails to exoticearthworks@gmail.com (admin@exoticearthworks.com.au forwards here) (Cloudflare Email Routing)
 - [x] Design preview buttons removed
 - [x] Google search basics: page title/description, business info for Google, sitemap, share image
 - [x] Google Search Console: domain verified, sitemap submitted
