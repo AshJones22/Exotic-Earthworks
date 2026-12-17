@@ -41,7 +41,7 @@ CSS = """<style>
 .pg .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
 .pg .thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
-.pg .feat{align-items:start}
+.pg .feat{align-items:stretch}
 .pg .feat a.card.lk{display:block;color:var(--text);text-decoration:none;cursor:pointer}
 .pg .feat a.card.lk h3{color:var(--text)}
 .pg .feat .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
