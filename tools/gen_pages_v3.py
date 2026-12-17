@@ -42,6 +42,8 @@ CSS = """<style>
 .pg .feat .card{margin:0;padding:24px;border-radius:14px}
 .pg .thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;display:block;margin-bottom:14px;border:1px solid var(--line)}
 .pg .feat{align-items:start}
+.pg .feat a.card.lk{display:block;color:var(--text);text-decoration:none;cursor:pointer}
+.pg .feat a.card.lk h3{color:var(--text)}
 .pg .feat .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
 .pg .feat .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.45);border-color:rgba(176,48,79,.55)}
 .pg .thumb{transition:width .35s cubic-bezier(.2,.7,.2,1),height .35s cubic-bezier(.2,.7,.2,1)}
@@ -119,9 +121,9 @@ about = f"""<section class="ph"><div class="in">
 <section class="band"><div class="in">
 <div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
-<div class="card"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
-<div class="card"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
-<div class="card"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-14.jpg" alt="Garden beds and landscaping" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></a>
+<a class="card lk" href="/contact/"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></a>
 </div></div></section>
 
 <section class="band alt"><div class="in split rev">
