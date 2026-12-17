@@ -181,7 +181,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 # ---------------- CONTACT ----------------
 FAQ = [("How much is dry hire?", "From $100 per day (2 day minimum)"),
        ("Do you deliver?", "Yes, we deliver across Sydney &amp; Central Coast including surrounding suburbs. Please fill out hire for delivery fee information."),
-       ("Can I hire an operator?", "Yes. Wet hire means we bring the machine and an experienced operator. Tell us about the job and we&rsquo;ll send a free quote."),
+       ("What services do you offer?", "Please see our services page and get in contact with our friendly team for a quote, we are able to match all prices according to your budget."),
        ("What if I need to cancel?", "Cancellations are free with 48 hours&rsquo; notice. Wet weather? We&rsquo;ll happily reschedule.")]
 form = """<div class="card" style="padding:26px"><h3 style="font-size:22px;margin-bottom:2px">Send an enquiry</h3><p class="muted" style="margin:0">We&rsquo;ll get back to you as soon as we can.</p><form id="cf" novalidate>
 <label for="cname">Name</label><input type="text" id="cname" autocomplete="name">
