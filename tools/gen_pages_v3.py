@@ -149,7 +149,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <h1>Excavation services for homes and job sites</h1>
 <p class="lead">Have our experienced operator do the job with wet hire, or hire the machine yourself with dry hire. Wet hire is quoted per job and quotes are free.</p>
 {BTNS}</div>
-{frame("photo-14.jpg","Excavator digging a trench along a lawn","Wet hire &middot; with an operator".replace("&middot;","·"),cover=True,w=627,h=350)}
+{frame("photo-14.jpg","Excavator digging a trench along a lawn","",cover=True,w=627,h=350)}
 </div></section>
 
 <section class="band alt"><div class="in">
