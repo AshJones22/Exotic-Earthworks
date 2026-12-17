@@ -162,7 +162,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <div class="eyebrow">Range of services</div><h2>Others services provided</h2>
 <p class="muted" style="max-width:640px">Tell us about your job and we&rsquo;ll send a free quote. Not on the list? Ask us our team.</p>
 <div class="sgrid">{scards}</div>
-<div class="btns" style="margin-top:26px"><a class="btn" href="/excavator-hire/#choose">Request a free quote</a></div>
+<div class="btns" style="margin-top:48px"><a class="btn" style="flex-direction:column;padding:12px 30px" href="/excavator-hire/#choose">Request a free quote<small style="display:block;color:#c9c9d0;margin-top:3px">Get a reply within 24 hours</small></a></div>
 </div></section>
 
 <section class="band"><div class="in split">
