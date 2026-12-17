@@ -231,3 +231,28 @@ print("wrote home (About)")
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n  </url>\n" for u in [g.SITE + "/", g.SITE + "/excavator-hire/"]) + "</urlset>\n"
 open(f"{ROOT}/public/sitemap.xml", "w", encoding="utf-8").write(sm)
+
+
+# ---- Preview only: Services and Contact pages (not published to public/ yet) ----
+def _prev(s):
+    s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?</script>", "", s, flags=re.S)
+    s = s.replace("<i>Our services</i>", '<i><a href="services.html">Our services</a></i>').replace("<i>Contact us</i>", '<i><a href="contact.html">Contact us</a></i>')
+    for k in ("services", "contact"):
+        s = s.replace(f'href="/{k}/"', f'href="{k}.html"')
+    s = s.replace('href="/excavator-hire/#choose"', 'href="excavator-hire.html#choose"').replace('href="/excavator-hire/"', 'href="excavator-hire.html"').replace('href="/"', 'href="index.html"')
+    s = s.replace('location.replace("/excavator-hire/"', 'location.replace("excavator-hire.html"')
+    return s.replace('"/img/', '"img/').replace('src="/favicon', 'src="favicon').replace('href="/favicon', 'href="favicon')
+
+
+import sys
+if "--preview" in sys.argv:
+    os.makedirs(PREVIEW, exist_ok=True)
+    for nm, ti, de, bd, sc in [
+        ("services", "Our Services | Exotic Earthworks", "Services", services, ""),
+        ("contact", "Contact Us | Exotic Earthworks", "Contact", contact, g.cscript)]:
+        pg = g.shell(nm, ti, de, bd, sc)
+        pg = pg.replace("</head>", CSS + "\n</head>", 1).replace('<main class="wrap">', '<main class="pg">', 1)
+        open(f"{PREVIEW}/{nm}.html", "w", encoding="utf-8").write(_prev(pg))
+    for nm, src in [("index", f"{ROOT}/public/index.html"), ("excavator-hire", f"{ROOT}/public/excavator-hire/index.html")]:
+        open(f"{PREVIEW}/{nm}.html", "w", encoding="utf-8").write(_prev(open(src, encoding="utf-8").read()))
+    print("preview written")
