@@ -252,7 +252,7 @@ header .logo-img{transition:height .65s cubic-bezier(.45,0,.2,1)!important;will-
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600;800&display=swap"></noscript>
 </head>
 <body>
 <header><div class="wrap">
@@ -271,7 +271,7 @@ header .logo-img{transition:height .65s cubic-bezier(.45,0,.2,1)!important;will-
 <div class="cta"><a class="btn" href="#choose">Book Now<small>(Wet and Dry hire options)</small></a></div>
 </div>
 <div class="photo">
-<img id="mainimg" src="/img/photo-09.jpg" fetchpriority="high" alt="1.8 tonne red and black mini excavator with bucket and dozer blade" width="700" height="875" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:var(--card);border-radius:10px;display:block">
+<img id="mainimg" src="/img/photo-09.webp" fetchpriority="high" alt="1.8 tonne red and black mini excavator with bucket and dozer blade" width="700" height="875" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:var(--card);border-radius:10px;display:block">
 <small id="cap">Our 1.8t mini excavator, ready to work</small>
 <div class="thumbs"><button type="button" class="arrow" id="gprev" aria-label="Previous photo">‹</button><div class="strip" id="strip"></div><button type="button" class="arrow" id="gnext" aria-label="Next photo">›</button></div>
 </div>
@@ -386,9 +386,9 @@ header .logo-img{transition:height .65s cubic-bezier(.45,0,.2,1)!important;will-
 <div id="paypanel" class="panel"><div class="inner"><div class="card" style="margin-top:16px">
 <h4 id="payhow" style="margin:0 0 8px;scroll-margin-top:16px">Choose your payment option</h4>
 <div class="payopts" role="radiogroup" aria-label="Payment method">
-<label class="opt payopt"><input type="radio" name="payvia" value="card" checked><span><b>Card</b><br><span class="muted">Visa or Mastercard, secure checkout with Square</span></span><span class="mini"><img src="/img/pay-visa.png" alt="Visa" height="22"><img src="/img/pay-mastercard.png" alt="Mastercard" height="22"></span></label>
-<label class="opt payopt"><input type="radio" name="payvia" value="afterpay"><span><b>Afterpay</b><br><span class="muted">4 interest-free instalments. Choose Afterpay on Square’s secure checkout.</span></span><span class="mini"><img src="/img/pay-afterpay.png" alt="Afterpay" height="22"></span></label>
-<label class="opt payopt"><input type="radio" name="payvia" value="paypal"><span><b>PayPal</b><br><span class="muted">Pay with your PayPal account.</span></span><span class="mini"><img src="/img/pay-paypal.png" alt="PayPal" height="22"></span></label>
+<label class="opt payopt"><input type="radio" name="payvia" value="card" checked><span><b>Card</b><br><span class="muted">Visa or Mastercard, secure checkout with Square</span></span><span class="mini"><img src="/img/pay-visa.webp" alt="Visa" height="22" loading="lazy" decoding="async"><img src="/img/pay-mastercard.webp" alt="Mastercard" height="22" loading="lazy" decoding="async"></span></label>
+<label class="opt payopt"><input type="radio" name="payvia" value="afterpay"><span><b>Afterpay</b><br><span class="muted">4 interest-free instalments. Choose Afterpay on Square’s secure checkout.</span></span><span class="mini"><img src="/img/pay-afterpay.webp" alt="Afterpay" height="22" loading="lazy" decoding="async"></span></label>
+<label class="opt payopt"><input type="radio" name="payvia" value="paypal"><span><b>PayPal</b><br><span class="muted">Pay with your PayPal account.</span></span><span class="mini"><img src="/img/pay-paypal.webp" alt="PayPal" height="22" loading="lazy" decoding="async"></span></label>
 </div>
 <p style="margin-top:14px"><a id="payl" class="btn" href="#" target="_blank" rel="noopener">Continue to Square</a></p>
 <p class="muted" id="paynote" style="font-size:14px">Your deposit is taken off your total hire cost. We keep a card on file to cover any damage, cleaning, fuel or late return costs.</p>
@@ -412,12 +412,12 @@ header .logo-img{transition:height .65s cubic-bezier(.45,0,.2,1)!important;will-
 </main>
 
 <footer><div class="wrap">
-<div class="accept" aria-label="Payment options"><span class="accept-l">Payment options</span><span class="pchip logo"><img src="/img/pay-visa.png" alt="Visa" width="250" height="144"></span><span class="pchip logo bare"><img src="/img/pay-mastercard.png" alt="Mastercard" width="216" height="72"></span><span class="pchip logo"><img src="/img/pay-paypal.png" alt="PayPal" width="239" height="70"></span><span class="pchip logo bare"><img src="/img/pay-afterpay.png" alt="Afterpay" width="223" height="77"></span></div>
+<div class="accept" aria-label="Payment options"><span class="accept-l">Payment options</span><span class="pchip logo"><img src="/img/pay-visa.webp" alt="Visa" width="250" height="144" loading="lazy" decoding="async"></span><span class="pchip logo bare"><img src="/img/pay-mastercard.webp" alt="Mastercard" width="216" height="72" loading="lazy" decoding="async"></span><span class="pchip logo"><img src="/img/pay-paypal.webp" alt="PayPal" width="239" height="70" loading="lazy" decoding="async"></span><span class="pchip logo bare"><img src="/img/pay-afterpay.webp" alt="Afterpay" width="223" height="77" loading="lazy" decoding="async"></span></div>
 <b class="bname">Exotic Earthworks</b> · Sydney &amp; Central Coast<br>
 <div class="fsoc"><a href="https://www.facebook.com/p/Exotic-Earthworks-61579664133200/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18"><text x="12" y="19" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial,sans-serif" fill="currentColor">f</text></svg></a><a href="https://www.instagram.com/exoticearthworks/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.2" fill="currentColor"/></svg></a></div>
 </div></footer>
 
-<div id="lb" role="dialog" aria-label="Enlarged photo"><img alt=""></div>
+<div id="lb" role="dialog" aria-label="Enlarged photo"><img alt="" loading="lazy" decoding="async"></div>
 <button type="button" id="chatfab" aria-label="Open chat assistant" aria-expanded="false"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v3"/><circle cx="16" cy="4" r="1.3" fill="#fff"/><rect x="5" y="8" width="22" height="15" rx="6"/><circle cx="12" cy="15" r="1.7" fill="#fff" stroke="none"/><circle cx="20" cy="15" r="1.7" fill="#fff" stroke="none"/><path d="M12.5 19c2 1.3 5 1.3 7 0"/><path d="M10 23v4l5-4"/></svg></button>
 <div id="chat" role="dialog" aria-label="Chat assistant">
 <div class="ch-head"><b>Exotic Earthworks</b><small>Virtual assistant</small><button type="button" id="chatx" aria-label="Close chat">×</button></div>
@@ -481,8 +481,8 @@ function draw(){
 }
 window.addEventListener("load",function(){
   if(!window.matchMedia||!matchMedia("(hover:hover)").matches)return;
-  var TR="/img/photo-01.jpg";
-  var MAP={"Soil, rubble & spoil moving":{src:"/img/svc-soil-rubble-spoil-moving.jpg",cap:""},"Tree Stump & Hedge Removal":{src:"/img/svc-tree-stump-hedge-removal.jpg",cap:""},"Plumbing support":{src:"/img/svc-plumbing-support.jpg",cap:""},"Retaining wall & slab prep":{src:"/img/svc-retaining-wall-slab-prep.jpg",cap:""},"Post holes & footings":{src:"/img/svc-post-holes-footings.jpg",cap:""},"Trenching & drainage":{src:TR,cap:""},"Garden beds & landscaping":{src:IMGS[IMGS.length-1],cap:""},"Levelling & site prep":{src:"/img/svc-levelling-site-prep.jpg",cap:""},"Pool & spa digs":{src:"/img/svc-pool-spa-digs.jpg",cap:""}};
+  var TR="/img/photo-01.webp";
+  var MAP={"Soil, rubble & spoil moving":{src:"/img/svc-soil-rubble-spoil-moving.webp",cap:""},"Tree Stump & Hedge Removal":{src:"/img/svc-tree-stump-hedge-removal.webp",cap:""},"Plumbing support":{src:"/img/svc-plumbing-support.webp",cap:""},"Retaining wall & slab prep":{src:"/img/svc-retaining-wall-slab-prep.webp",cap:""},"Post holes & footings":{src:"/img/svc-post-holes-footings.webp",cap:""},"Trenching & drainage":{src:TR,cap:""},"Garden beds & landscaping":{src:IMGS[IMGS.length-1],cap:""},"Levelling & site prep":{src:"/img/svc-levelling-site-prep.webp",cap:""},"Pool & spa digs":{src:"/img/svc-pool-spa-digs.webp",cap:""}};
   Array.prototype.forEach.call(document.querySelectorAll("#wet .svcs .opt"),function(l){var d=MAP[l.querySelector("input").value];if(!d)return;var w=document.createElement("div");w.className="ex";var i=document.createElement("img");i.alt="";i.loading="lazy";i.decoding="async";i.src=d.src;w.appendChild(i);l.appendChild(w);l.classList.add("hasex")});
 });
 try{history.scrollRestoration="manual"}catch(e){}
@@ -610,7 +610,7 @@ $("wsend").onclick=function(){
   if(CFG.formKey){$("wmsg").innerHTML="Sending your request…";sendForm("Wet hire quote request – "+$("wname").value,body,$("wemail").value,function(ok,err){if(ok){$("wmsg").innerHTML="Thanks! Your quote request has been sent. We’ll get back to you within an hour.";Array.prototype.forEach.call(document.querySelectorAll("#wet input[type=checkbox]"),function(i){if(i.checked){if(i.id==="wotherchk")$("wother").value="";i.checked=false;i.dispatchEvent(new Event("change",{bubbles:true}))}});wcheck()}else{$("wmsg").innerHTML="Sorry, we couldn’t send your request just now. Please try again, or <a href=\""+CFG.messenger+"\" target=\"_blank\" rel=\"noopener\">message us on Facebook</a>.<br><small style=\"opacity:.6\">("+String(err||"unknown error").replace(/</g,"&lt;")+")</small>"}},"Hi "+$("wname").value.trim().split(" ")[0]+",\n\nThanks for contacting Exotic Earthworks! We’ve received your quote request and will be in contact within an hour.\n\nYour request:\n"+body+"\n\nQuestions? Just reply to this email.\n\nExotic Earthworks\nSydney & Central Coast")}
   else{deliver(body,link,"wmsg");}
 };
-var IMGS=["/img/photo-09.jpg", "/img/photo-10.jpg", "/img/photo-11.jpg", "/img/photo-12.jpg", "/img/photo-13.jpg","/img/photo-14.jpg"],CAP=["Our 1.8t mini excavator, ready to work", "Side view with canopy, rubber tracks and bucket", "Quick-hitch coupler and bucket", "Dozer blade and rubber tracks", "Lifting a log on site","Trench digging in a backyard (illustrative image)"],ALT=["Red and black 1.8 tonne mini excavator with bucket and dozer blade", "Side view of the red mini excavator with canopy, rubber tracks and bucket", "Close-up of the quick-hitch coupler and digging bucket", "Dozer blade and rubber tracks on the mini excavator", "Mini excavator lifting a large log","Mini excavator digging a trench in a residential backyard"];
+var IMGS=["/img/photo-09.webp", "/img/photo-10.webp", "/img/photo-11.webp", "/img/photo-12.webp", "/img/photo-13.webp","/img/photo-14.webp"],CAP=["Our 1.8t mini excavator, ready to work", "Side view with canopy, rubber tracks and bucket", "Quick-hitch coupler and bucket", "Dozer blade and rubber tracks", "Lifting a log on site","Trench digging in a backyard (illustrative image)"],ALT=["Red and black 1.8 tonne mini excavator with bucket and dozer blade", "Side view of the red mini excavator with canopy, rubber tracks and bucket", "Close-up of the quick-hitch coupler and digging bucket", "Dozer blade and rubber tracks on the mini excavator", "Mini excavator lifting a large log","Mini excavator digging a trench in a residential backyard"];
 var gi=0,mi=$("mainimg"),strip=$("strip");
 IMGS.forEach(function(s,i){var b=document.createElement("button");b.type="button";b.className="th";b.setAttribute("aria-label","Show photo "+(i+1)+": "+CAP[i]);var im=document.createElement("img");im.src=s.replace("/img/","/img/thumb-");im.alt="";im.loading="lazy";im.decoding="async";b.appendChild(im);b.onclick=function(){show(i)};strip.appendChild(b)});
 function show(i){
