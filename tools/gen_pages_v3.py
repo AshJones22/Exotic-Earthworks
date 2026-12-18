@@ -113,9 +113,9 @@ about = f"""<section class="ph"><div class="in">
 </div></section>
 
 <section style="padding:0 0 56px"><div class="in"><div class="trio">
-<div class="frame"><img src="/img/about-1.jpg" alt="Stone slab garden path with gravel and lawn" width="640" height="800"></div>
-<div class="frame"><img src="/img/about-2.jpg" alt="Landscaped garden beds with paved edging and lawn" width="640" height="800"></div>
-<div class="frame"><img src="/img/about-3.jpg" alt="Curved stone retaining wall with garden beds" width="640" height="800"></div>
+<div class="frame"><img src="/img/about-1.webp" alt="Stone slab garden path with gravel and lawn" width="640" height="800"></div>
+<div class="frame"><img src="/img/about-2.webp" alt="Landscaped garden beds with paved edging and lawn" width="640" height="800"></div>
+<div class="frame"><img src="/img/about-3.webp" alt="Curved stone retaining wall with garden beds" width="640" height="800"></div>
 </div></div></section>
 
 <section class="band alt"><div class="in">
@@ -126,10 +126,10 @@ about = f"""<section class="ph"><div class="in">
 <section class="band"><div class="in">
 <div class="eyebrow">Our experience</div><h2>View all our services</h2>
 <div class="feat">
-<div class="card"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.jpg" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
-<div class="card"><img class="thumb" src="/img/about-2.jpg" alt="Landscaped garden beds with paved edging and lawn" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
-<div class="card"><img class="thumb" src="/img/photo-01.jpg" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
-<a class="card lk" href="/excavator-hire/"><img class="thumb" src="/img/photo-10.jpg" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
+<div class="card"><img class="thumb" src="/img/svc-retaining-wall-slab-prep.webp" alt="Retaining wall and slab preparation" width="64" height="64"><h3>Construction</h3><p class="muted" style="margin:0">Site prep, digging and groundwork for builds and renovations.</p></div>
+<div class="card"><img class="thumb" src="/img/about-2.webp" alt="Landscaped garden beds with paved edging and lawn" width="64" height="64"><h3>Landscaping</h3><p class="muted" style="margin:0">Levelling, garden beds, retaining walls and clean-ups.</p></div>
+<div class="card"><img class="thumb" src="/img/photo-01.webp" alt="Trenching and drainage" width="64" height="64"><h3>Plumbing</h3><p class="muted" style="margin:0">Trenching and digging support for pipe, water and sewer lines.</p></div>
+<a class="card lk" href="/excavator-hire/"><img class="thumb" src="/img/photo-10.webp" alt="1.8 tonne mini excavator" width="64" height="64"><h3>1.8T Excavator hire</h3><p class="muted" style="margin:0">Dry hire from $100 per day, or wet hire with an experienced operator. Delivered to your site.</p></a>
 </div></div></section>
 
 {cta("Ready to book?", "Check your dates and lock them in with a deposit. Questions first? We&rsquo;re happy to help.")}"""
@@ -139,15 +139,15 @@ assert _m, "experience section not found"
 EXP = _m.group(0)
 
 # ---------------- SERVICES ----------------
-SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches.", "photo-01.jpg"),
-      ("Pool & spa digs", "Small plunge pools, spas and tight-access excavation.", "svc-pool-spa-digs.jpg"),
-      ("Tree stump & hedge removal", "Dig out and clear tree stumps, hedges and roots.", "svc-tree-stump-hedge-removal.jpg"),
-      ("Levelling & site prep", "Shape yards and prepare for slabs, sheds and paving.", "svc-levelling-site-prep.jpg"),
-      ("Post holes & footings", "Fences, decks, pergolas and posts.", "svc-post-holes-footings.jpg"),
-      ("Garden beds & landscaping", "Shaping, turf removal and moving soil.", "about-3.jpg"),
-      ("Retaining wall & slab prep", "Dig-outs and base preparation.", "svc-retaining-wall-slab-prep.jpg"),
-      ("Soil, rubble & spoil moving", "Shift and load material around your site.", "svc-soil-rubble-spoil-moving.jpg"),
-      ("Plumbing support", "Digging for pipe, water and sewer lines.", "svc-plumbing-support.jpg")]
+SC = [("Trenching & drainage", "Stormwater, ag drains, pipe and cable trenches.", "photo-01.webp"),
+      ("Pool & spa digs", "Small plunge pools, spas and tight-access excavation.", "svc-pool-spa-digs.webp"),
+      ("Tree stump & hedge removal", "Dig out and clear tree stumps, hedges and roots.", "svc-tree-stump-hedge-removal.webp"),
+      ("Levelling & site prep", "Shape yards and prepare for slabs, sheds and paving.", "svc-levelling-site-prep.webp"),
+      ("Post holes & footings", "Fences, decks, pergolas and posts.", "svc-post-holes-footings.webp"),
+      ("Garden beds & landscaping", "Shaping, turf removal and moving soil.", "about-3.webp"),
+      ("Retaining wall & slab prep", "Dig-outs and base preparation.", "svc-retaining-wall-slab-prep.webp"),
+      ("Soil, rubble & spoil moving", "Shift and load material around your site.", "svc-soil-rubble-spoil-moving.webp"),
+      ("Plumbing support", "Digging for pipe, water and sewer lines.", "svc-plumbing-support.webp")]
 scards = "".join(f'<div class="sc"><img src="/img/{im}" alt="{e(t)}" width="700" height="525"><div class="t"><b>{e(t)}</b><span>{e(d)}</span></div></div>' for t, d, im in SC)
 ATT = ["200 mm digging bucket", "400 mm digging bucket", "600 mm digging bucket", "1000 mm mud bucket", "Thumb grab", "Ripper", "Rock crusher", "Rake", "Quick hitch"]
 services = f"""<section class="ph"><div class="in hgrid">
@@ -155,7 +155,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 <h1>Earthworks Services &amp; Excavator Hire</h1>
 <p class="lead">Have our experienced team help you with a range of services, or hire the machine yourself with dry hire options.</p>
 {BTNS}</div>
-{frame("photo-14.jpg","Excavator digging a trench along a lawn","",cover=True,w=627,h=350)}
+{frame("photo-14.webp","Excavator digging a trench along a lawn","",cover=True,w=627,h=350)}
 </div></section>
 
 {EXP}
@@ -168,7 +168,7 @@ services = f"""<section class="ph"><div class="in hgrid">
 </div></section>
 
 <section class="band"><div class="in split">
-{frame("photo-09.jpg","1.8 tonne mini excavator available for dry hire","Dry hire &middot; you operate".replace("&middot;","·"),w=700,h=875)}
+{frame("photo-09.webp","1.8 tonne mini excavator available for dry hire","Dry hire &middot; you operate".replace("&middot;","·"),w=700,h=875)}
 <div><div class="eyebrow">Dry hire</div><h2>Hire the machine, do it yourself</h2>
 <p>A 1.8 tonne mini excavator with trailer, delivered to your site. From <b>$100 per day</b>.</p>
 <ul class="ticks"><li>2 day minimum hire</li><li>$250 deposit comes off your total hire cost</li><li>Drop off $50 within Sydney metro, $75 outside</li><li>Pay the remaining amount 24 hours before delivery or pick up</li></ul>
@@ -206,7 +206,7 @@ contact = f"""<section class="ph sm"><div class="in">
 <div class="card infocard">{ico("mail")}<div><b>Email us</b><span class="muted"><a href="mailto:admin@exoticearthworks.com.au">admin@ExoticEarthworks.com.au</a></span></div></div>
 <div class="card infocard">{ico("share")}<div><b>Follow us</b><span class="muted"><a href="{g.FB}" target="_blank" rel="noopener">Facebook</a> &middot; <a href="{g.IG}" target="_blank" rel="noopener">Instagram</a></span></div></div>
 <div class="card infocard">{ico("pin")}<div><b>Service area</b><span class="muted">Sydney &amp; Central Coast (Surrounding Suburbs)</span></div></div>
-{frame("photo-10.jpg","Exotic Earthworks mini excavator","Ready for your next job")}
+{frame("photo-10.webp","Exotic Earthworks mini excavator","Ready for your next job")}
 </div>
 </div></section>
 
